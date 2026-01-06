@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🚆Train Tracking</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- NAVBAR SECTION -->
+  <header class="navbar">
+    <div class="logo">🚆RailTime</div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Train</a>
+      <a href="#">Live Status</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find Train Timings Instantly</h1>
+      <p>Search trains between stations with accurate timing</p>
+      <div class="hero-card">
+        <div class="field">
+          <span>🚉</span>
+          <input type="text" id="from-station" placeholder="From station (e.g. kottayam)" />
+        </div>
+        <div class="field">
+          <span>🚉</span>
+          <input type="text" id="to-station" placeholder="To station (e.g. ernakulam)" />
+        </div>
+        <div class="field">
+          <span>📅</span>
+          <input type="date" id="date-input" />
+        </div>
+
+        <button class="btn" id="search-btn">Search Train</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT SECTION -->
+  <section class="result" id="results-container">
+    <h2>Available Trains</h2>
+    <div style="text-align:center; padding:20px; color:gray;">
+      <p>Enter station details to search...</p>
+    </div>
+  </section>
+
+  <!-- FOOTER SECTION -->
+  <footer>© 2025 RailTime | Designed for an project Experiment</footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
